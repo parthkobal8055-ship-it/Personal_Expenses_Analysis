@@ -1,0 +1,121 @@
+Transaction_ID,Date,Category,Description,Amount_INR,Payment_Mode
+TXN031,2026-01-01,Education,Stationery,3862,Net Banking
+TXN094,2026-01-01,Shopping,Household items,4688,Debit Card
+TXN088,2026-01-01,Food,Groceries,943,Net Banking
+TXN051,2026-01-02,Health,Medicine,1652,Credit Card
+TXN102,2026-01-03,Travel,Auto,1373,UPI
+TXN114,2026-01-11,Health,Fitness,2948,Net Banking
+TXN120,2026-01-14,Health,Fitness,2411,UPI
+TXN084,2026-01-15,Travel,Train,708,UPI
+TXN017,2026-01-17,Bills,Electricity,1088,Debit Card
+TXN080,2026-01-20,Food,Groceries,833,Credit Card
+TXN099,2026-01-24,Entertainment,OTT subscription,150,Cash
+TXN054,2026-02-01,Food,Groceries,1160,Debit Card
+TXN038,2026-02-02,Travel,Auto,490,Debit Card
+TXN024,2026-02-02,Entertainment,Event,1321,Credit Card
+TXN040,2026-02-04,Food,Groceries,518,UPI
+TXN064,2026-02-05,Shopping,Shoes,3059,Cash
+TXN100,2026-02-07,Education,Stationery,3580,Credit Card
+TXN073,2026-02-08,Bills,Electricity,608,Cash
+TXN109,2026-02-09,Shopping,Accessories,3803,Debit Card
+TXN012,2026-02-10,Food,Lunch,642,Cash
+TXN033,2026-02-13,Food,Lunch,211,Credit Card
+TXN002,2026-02-14,Food,Groceries,1166,Net Banking
+TXN070,2026-02-17,Shopping,Accessories,616,Credit Card
+TXN049,2026-02-17,Food,Snacks,80,Cash
+TXN007,2026-02-22,Food,Lunch,739,UPI
+TXN026,2026-02-28,Health,Medicine,2886,Net Banking
+TXN067,2026-03-01,Education,Books,1183,UPI
+TXN057,2026-03-03,Shopping,Shoes,3507,Net Banking
+TXN092,2026-03-07,Travel,Cab,1165,Cash
+TXN042,2026-03-09,Bills,Internet,2358,Net Banking
+TXN111,2026-03-20,Food,Lunch,834,Cash
+TXN030,2026-03-24,Shopping,Shoes,3263,Net Banking
+TXN093,2026-03-31,Travel,Fuel,1417,Net Banking
+TXN078,2026-04-01,Health,Medicine,765,Credit Card
+TXN056,2026-04-06,Food,Snacks,214,UPI
+TXN053,2026-04-08,Bills,Water bill,784,Debit Card
+TXN011,2026-04-09,Entertainment,Gaming,1282,UPI
+TXN089,2026-04-11,Health,Fitness,2913,Debit Card
+TXN004,2026-04-12,Shopping,Clothes,4797,Net Banking
+TXN035,2026-04-19,Food,Snacks,916,Net Banking
+TXN050,2026-04-20,Food,Coffee,1035,Credit Card
+TXN003,2026-04-22,Travel,Bus,221,Cash
+TXN041,2026-05-02,Health,Medicine,2205,Debit Card
+TXN001,2026-05-06,Bills,Electricity,1276,Cash
+TXN015,2026-05-06,Shopping,Shoes,4575,Cash
+TXN046,2026-05-08,Food,Dinner,273,Cash
+TXN076,2026-05-08,Health,Medicine,2893,UPI
+TXN079,2026-05-08,Food,Dinner,893,Debit Card
+TXN025,2026-05-09,Travel,Fuel,1113,Net Banking
+TXN107,2026-05-13,Bills,Water bill,1993,Cash
+TXN014,2026-05-17,Food,Dinner,479,UPI
+TXN117,2026-05-20,Health,Doctor visit,998,Credit Card
+TXN005,2026-05-23,Travel,Fuel,1236,UPI
+TXN068,2026-05-25,Bills,Internet,1265,Net Banking
+TXN027,2026-05-31,Entertainment,Gaming,328,Credit Card
+TXN115,2026-06-02,Travel,Bus,750,Credit Card
+TXN066,2026-06-03,Shopping,Clothes,4743,UPI
+TXN081,2026-06-06,Food,Coffee,766,Cash
+TXN091,2026-06-08,Bills,Mobile recharge,2227,Credit Card
+TXN098,2026-06-08,Travel,Auto,1407,Cash
+TXN036,2026-06-09,Entertainment,OTT subscription,1560,Credit Card
+TXN090,2026-06-10,Travel,Cab,1306,UPI
+TXN060,2026-06-10,Education,Books,2843,Cash
+TXN082,2026-06-18,Food,Lunch,866,Debit Card
+TXN071,2026-06-20,Entertainment,Movie,107,Cash
+TXN008,2026-06-26,Travel,Cab,1765,Net Banking
+TXN086,2026-06-26,Food,Snacks,939,Debit Card
+TXN032,2026-07-05,Travel,Bus,259,Debit Card
+TXN075,2026-07-06,Travel,Bus,661,UPI
+TXN101,2026-07-16,Travel,Train,428,Credit Card
+TXN087,2026-07-17,Travel,Train,266,Net Banking
+TXN118,2026-07-27,Shopping,Household items,2953,Cash
+TXN043,2026-07-28,Shopping,Shoes,4074,Cash
+TXN113,2026-08-04,Travel,Auto,1735,Credit Card
+TXN044,2026-08-05,Food,Coffee,775,Credit Card
+TXN052,2026-08-05,Food,Coffee,634,Net Banking
+TXN047,2026-08-05,Food,Coffee,337,Cash
+TXN006,2026-08-05,Entertainment,OTT subscription,1529,Debit Card
+TXN037,2026-08-13,Education,Stationery,1629,Net Banking
+TXN105,2026-08-15,Entertainment,Gaming,1646,Net Banking
+TXN048,2026-08-15,Food,Lunch,204,Net Banking
+TXN072,2026-08-15,Bills,Mobile recharge,811,Net Banking
+TXN106,2026-08-17,Entertainment,Event,1222,Cash
+TXN013,2026-08-21,Health,Doctor visit,1238,Debit Card
+TXN104,2026-08-22,Food,Lunch,298,Cash
+TXN061,2026-08-23,Food,Lunch,664,Debit Card
+TXN062,2026-08-23,Health,Medicine,138,Net Banking
+TXN095,2026-08-27,Food,Coffee,709,Credit Card
+TXN096,2026-08-31,Travel,Auto,1076,Cash
+TXN034,2026-09-01,Entertainment,OTT subscription,362,Net Banking
+TXN022,2026-09-10,Travel,Auto,1073,UPI
+TXN028,2026-09-14,Food,Groceries,589,Cash
+TXN055,2026-09-15,Food,Snacks,1026,Net Banking
+TXN103,2026-09-23,Entertainment,OTT subscription,460,Credit Card
+TXN108,2026-09-24,Entertainment,Gaming,1668,Credit Card
+TXN059,2026-09-25,Travel,Train,1187,Debit Card
+TXN119,2026-10-01,Entertainment,OTT subscription,1374,UPI
+TXN009,2026-10-02,Food,Groceries,990,UPI
+TXN063,2026-10-03,Education,Books,400,Cash
+TXN110,2026-10-04,Food,Dinner,704,UPI
+TXN112,2026-10-05,Food,Coffee,727,Credit Card
+TXN065,2026-10-06,Travel,Auto,927,Debit Card
+TXN116,2026-10-07,Health,Doctor visit,2304,Net Banking
+TXN074,2026-10-10,Shopping,Accessories,4971,Cash
+TXN010,2026-10-10,Education,Online course,422,Debit Card
+TXN016,2026-10-13,Travel,Cab,1340,Cash
+TXN020,2026-10-15,Food,Lunch,555,Net Banking
+TXN018,2026-10-18,Travel,Bus,462,Debit Card
+TXN085,2026-10-25,Health,Doctor visit,831,Debit Card
+TXN021,2026-10-26,Food,Snacks,927,Credit Card
+TXN039,2026-10-29,Food,Snacks,521,Cash
+TXN058,2026-11-14,Food,Snacks,131,UPI
+TXN077,2026-11-14,Travel,Train,862,Cash
+TXN023,2026-11-18,Entertainment,Movie,413,Cash
+TXN069,2026-11-21,Food,Dinner,466,Debit Card
+TXN097,2026-11-21,Bills,Mobile recharge,2261,Net Banking
+TXN029,2026-11-24,Shopping,Clothes,2644,Net Banking
+TXN083,2026-11-25,Health,Doctor visit,1538,Net Banking
+TXN019,2026-11-26,Food,Coffee,860,Credit Card
+TXN045,2026-11-27,Travel,Bus,1409,UPI
